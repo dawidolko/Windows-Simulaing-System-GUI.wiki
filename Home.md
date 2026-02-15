@@ -22,15 +22,6 @@ A fully customizable portfolio website that recreates the Windows 10 desktop exp
 - ⚙️ **Settings Panel** - Customize your experience
 - 🌐 **PWA Support** - Install as a progressive web app
 
-## Quick Links
-
-- [Getting Started](Getting-Started)
-- [Project Structure](Project-Structure)
-- [Features](Features)
-- [Customization Guide](Customization-Guide)
-- [Technology Stack](Technology-Stack)
-- [Contributing](Contributing)
-
 ## Author
 
 **Dawid Olko**
