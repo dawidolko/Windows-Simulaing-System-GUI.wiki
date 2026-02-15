@@ -1,10 +1,8 @@
 # Windows Simulation System GUI
 
-[![Build](https://img.shields.io/github/actions/workflow/status/StudiaRzeszow/Windows-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/StudiaRzeszow/Windows-Simulaing-System-GUI/actions)
-[![License](https://img.shields.io/github/license/StudiaRzeszow/Windows-Simulaing-System-GUI)](https://github.com/StudiaRzeszow/Windows-Simulaing-System-GUI/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/StudiaRzeszow/Windows-Simulaing-System-GUI?style=social)](https://github.com/StudiaRzeszow/Windows-Simulaing-System-GUI/stargazers)
-
-> 🌐 **Live Demo:** https://windows.studiarzeszow.pl
+[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Windows-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/actions)
+[![License](https://img.shields.io/github/license/dawidolko/Windows-Simulaing-System-GUI)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/dawidolko/Windows-Simulaing-System-GUI?style=social)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/stargazers)
 
 ## Overview
 
@@ -47,7 +45,7 @@ Windows-Simulaing-System-GUI/
 
 ```bash
 # Clone repository
-git clone https://github.com/StudiaRzeszow/Windows-Simulaing-System-GUI.git
+git clone https://github.com/dawidolko/Windows-Simulaing-System-GUI.git
 
 # Navigate to project
 cd Windows-Simulaing-System-GUI
@@ -64,8 +62,8 @@ npm run build
 
 ## Author
 
-**StudiaRzeszow**
-- GitHub: https://github.com/StudiaRzeszow
+**Dawid Olko**
+- GitHub: https://github.com/dawidolko
 
 ## License
 
@@ -83,4 +81,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-Gotowe! Podaj kolejną nazwę repo 🚀
+Przepraszam za błąd! Gotowe - poprawione na dawidolko. Podaj kolejną nazwę repo 🚀
