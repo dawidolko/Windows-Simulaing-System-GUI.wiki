@@ -1,72 +1,55 @@
-# Windows Simulation System GUI
+# Windows Desktop Portfolio
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Windows-Simulaing-System-GUI/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Windows-Simulaing-System-GUI)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Windows-Simulaing-System-GUI?style=social)](https://github.com/dawidolko/Windows-Simulaing-System-GUI/stargazers)
+A portfolio site that opens as a Windows 10 style desktop. Instead of scrolling through sections, visitors unlock a lock screen, use a start menu and taskbar, and open draggable windows. Each "application" shows part of the portfolio (about me, education, projects, skills, resume, contact) or a small working tool (a rich-text editor, a spreadsheet, a mail form).
 
-## Overview
+It is an ordinary React single-page app; the operating system is only the interface metaphor. It is not affiliated with Microsoft.
 
-A fully customizable portfolio website that recreates the Windows 10 desktop experience entirely in the browser. Built with React and JavaScript, this single-page application simulates a complete operating system interface with draggable windows, start menu, themed applications, wallpapers, and more.
+**Live demo:** https://windows.dawidolko.pl
 
-### Key Features
+## Credits
 
-- 🖥️ **Authentic Windows 10 UI** - Pixel-perfect desktop experience
-- 📱 **Responsive Design** - Works on desktop and mobile devices
-- 🎨 **Customizable Themes** - Change wallpapers and color schemes
-- 🪟 **Draggable Windows** - Fully interactive window management
-- 📂 **Built-in Applications** - VSCode, Mail, Spreadsheet, and more
-- 🔐 **Lock Screen** - Authentic login experience
-- 📋 **Context Menus** - Right-click functionality
-- ⚙️ **Settings Panel** - Customize your experience
-- 🌐 **PWA Support** - Install as a progressive web app
+This repository is an adaptation of [Portfolio_OS_Theme](https://github.com/srinibasbiswal/Portfolio_OS_Theme) by [Srinibas Biswal](https://github.com/srinibasbiswal), released under the MIT licence. The [LICENSE](https://github.com/dawidolko/Windows-Simulaing-System-GUI/blob/main/LICENSE) keeps both notices: Copyright (c) 2020 Srinibas Biswal and Copyright (c) 2024 Dawid Olko.
 
-## Technology Stack
+According to [`CREDITS.md`](https://github.com/dawidolko/Windows-Simulaing-System-GUI/blob/main/CREDITS.md) and the commit history, this fork:
 
-- **React** - Frontend framework
-- **JavaScript** - Core programming language
-- **CSS3** - Styling and animations
-- **HTML5** - Markup structure
-- **PWA** - Progressive Web App capabilities
+- replaced the profile content and CV with Dawid Olko's own
+- adapted the styling and applications
+- dropped the Fabric icon fonts and draws interface icons from Fluent UI System Icons paths (`src/fluentIcons.js`)
+- added an accessibility panel, reduced-motion support, a canonical URL, `sitemap.xml`, a generated `404.html` and a PWA service worker
 
-## Project Structure
+## Features
 
-```
-Windows-Simulaing-System-GUI/
-├── src/
-│   ├── components/
-│   ├── apps/
-│   ├── styles/
-│   └── assets/
-├── public/
-└── README.md
-```
+- Lock screen, sign-in, shutdown and a "blue screen" 404 view, switched by Redux system state
+- Desktop with icons, right-click context menu, start menu, taskbar, clock, calendar overlay and action center
+- Draggable windows (`react-draggable`)
+- Apps: About Me (with Education, Projects, Skills, Resume, Contact Me tabs), VSCode, JIO Saavn, Chrome, Mail, Word (Quill editor), Spreadsheet, Settings (background)
+- Mail, Word and Spreadsheet are lazy-loaded
+- Contact form that sends through EmailJS from the browser
+- Installable as a PWA (`public/pwa.js`, `public/sw.js`)
 
-## Quick Start
+## Tech stack
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Windows-Simulaing-System-GUI.git
+From [`package.json`](https://github.com/dawidolko/Windows-Simulaing-System-GUI/blob/main/package.json):
 
-# Navigate to project
-cd Windows-Simulaing-System-GUI
+| Area | Packages |
+| --- | --- |
+| Framework | React 17, Create React App (`react-scripts` 5) |
+| State / routing | Redux 4, React Redux 7, React Router 5 |
+| UI | Fluent UI React 8, UIkit 3, Sass |
+| Windows and menus | `react-draggable`, `react-contexify` |
+| Apps | Quill / `react-quilljs`, `react-spreadsheet`, `react-calendar` |
+| Time | `moment-timezone`, `react-moment`, `react-live-clock` |
+| Email | `emailjs-com` |
+| Tests | Testing Library (React, jest-dom, user-event) |
 
-# Install dependencies
-npm install
+## Related projects
 
-# Run development server
-npm start
+Four desktop-simulator portfolios share this idea, each on a different stack: Windows (this repo), [Ubuntu](https://github.com/dawidolko/Ubuntu-Simulaing-System-GUI), [macOS](https://github.com/dawidolko/Macos-Simulaing-System-GUI) and [Deepin Linux](https://github.com/dawidolko/Linux-Simulaing-System-GUI).
 
-# Build for production
-npm run build
-```
+## Pages
 
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
