@@ -4,10 +4,6 @@
 
 The Mail app needs `REACT_APP_EMAILJS_KEY` at build time, plus an EmailJS service named `default_service` and a template named `from_website`. Without them the request fails and the error message is shown.
 
-### The README mentions Firebase. Where is it?
-
-`package.json` has no Firebase dependency and no source file imports it. "Firebase" appears only as a skill name in `src/utils/data/user.config.js`.
-
 ### `npm run build` fails on Windows with "INLINE_RUNTIME_CHUNK is not recognized".
 
 The build script sets variables in POSIX shell syntax. Run it from WSL or Git Bash, or set the two variables another way before running `react-scripts build`.
