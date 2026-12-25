@@ -1,5 +1,7 @@
 # Windows Desktop Portfolio
 
+![Windows Desktop Portfolio: a picture of the project above a band with its logo, its name and windows.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Windows-Simulaing-System-GUI/images/banner.jpg)
+
 A portfolio site that opens as a Windows 10 style desktop. Instead of scrolling through sections, visitors unlock a lock screen, use a start menu and taskbar, and open draggable windows. Each "application" shows part of the portfolio (about me, education, projects, skills, resume, contact) or a small working tool (a rich-text editor, a spreadsheet, a mail form).
 
 It is an ordinary React single-page app; the operating system is only the interface metaphor. It is not affiliated with Microsoft.
@@ -26,6 +28,8 @@ According to [`CREDITS.md`](https://github.com/dawidolko/Windows-Simulaing-Syste
 - Mail, Word and Spreadsheet are lazy-loaded
 - Contact form that sends through EmailJS from the browser
 - Installable as a PWA (`public/pwa.js`, `public/sw.js`)
+
+![Windows Desktop Portfolio on a desktop screen](https://raw.githubusercontent.com/dawidolko/Windows-Simulaing-System-GUI/main/docs/readme/desktop.webp)
 
 ## Tech stack
 

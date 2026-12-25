@@ -33,3 +33,5 @@ npm run eject   # Create React App eject (one-way)
 ```
 
 The build runs with `INLINE_RUNTIME_CHUNK=false` and `GENERATE_SOURCEMAP=false`. See [[FAQ]] about the default test file.
+
+<img src="https://raw.githubusercontent.com/dawidolko/Windows-Simulaing-System-GUI/main/docs/readme/mobile.webp" alt="Windows Desktop Portfolio on a phone" width="300">
